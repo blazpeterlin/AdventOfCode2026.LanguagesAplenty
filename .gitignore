@@ -424,3 +424,18 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Advent of Code puzzle inputs (not redistributable)
+input*.txt
+
+# Kotlin / Gradle
+.gradle/
+.kotlin/
+day10-kotlin/build/
+
+# Clojure
+.cpcache/
+
+# Python
+.venv/
+.mypy_cache/
