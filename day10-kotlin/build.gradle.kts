@@ -10,3 +10,8 @@ repositories {
 application {
     mainClass.set("MainKt")
 }
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_24
+    targetCompatibility = JavaVersion.VERSION_24
+}

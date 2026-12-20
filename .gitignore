@@ -439,3 +439,6 @@ day10-kotlin/build/
 # Python
 .venv/
 .mypy_cache/
+
+# Kotlin IntelliJ
+.idea/
