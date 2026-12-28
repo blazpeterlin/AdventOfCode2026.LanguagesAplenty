@@ -17,3 +17,15 @@ Advent Of Code 2026, one language per day
 | 12 | `day12-csharp` | C# | `dotnet run` |
 
 Puzzle inputs (`input*.txt`) are git-ignored.
+
+Day 12 reads `input.txt` into a list of strings independently of the search helpers.
+`BfsVibed.Find` searches a map of points to `GridNode` values, with walls and unit-cost
+moves. Missing points are impassable. `BfsVibed.FindWeighted` uses Dijkstra's algorithm
+on a map of `WeightedGridNode` values. Each node stores six nullable costs for its
+pairs of sides; null means that passage is blocked. Passage costs are non-negative and
+the same in either direction. A weighted search starts and ends at a particular side
+of a node, represented by `WeightedGridState`. Crossing between adjacent nodes' touching
+sides costs zero; a missing neighbor cannot be crossed. Costs therefore include each
+node passage made, including the destination node if its exit side is the destination.
+Both searches return minimum costs and predecessors for reachable states and can
+reconstruct paths. X increases right and Y increases down.
